@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Side by Side · Blackburn Family History</title>
+<meta name="description" content="A film by Ethan Blackburn about Ed and Emily, the people they helped, and the family that came before them. Watch the documentary and explore the family tree.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a1718">
+<meta property="og:title" content="Side by Side · Blackburn Family History">
+<meta property="og:description" content="A film for Dad, by Ethan Blackburn. Watch Side by Side and explore the family tree.">
+<meta property="og:image" content="https://ethan-blackburn.github.io/side-by-side/river.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="seal.svg">
+<link rel="preload" href="river.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script defer src="screen.js"></script>
+</head>
+<body>
+<header id="film"><a href="#film" class="brand"><img src="seal.svg" width="42" height="42" alt="">Blackburn Family History</a>
+<nav aria-label="Sections"><a href="#film" aria-current="location">The film</a><a href="#family">Family tree</a></nav></header>
+<main>
+<section class="cinema" aria-label="The documentary">
+<div class="player" id="screen">
+<video id="movie" playsinline controls preload="metadata" poster="river.jpg" width="1920" height="1080" aria-label="Side by Side, a film by Ethan Blackburn" src="side-by-side.mp4">
+<track kind="captions" label="English" srclang="en" src="english.vtt">
+<a href="side-by-side.mp4">Watch Side by Side</a>
+</video>
+<div class="curtain" hidden>
+<img class="portrait" src="river.jpg" alt="Ed and Emily laughing together by the river" width="1920" height="1080">
+<div class="titles"><p class="over">A film by Ethan Blackburn</p>
+<h1>Side <em>by</em> Side</h1>
+<div class="start"><button id="play" type="button" aria-label="Play Side by Side"><svg width="17" height="17" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 2.6a1 1 0 0 1 1.6-.9l12 7.4a1 1 0 0 1 0 1.8l-12 7.4a1 1 0 0 1-1.6-.9Z"/></svg>Play film</button><span>19 min 22 sec</span></div>
+</div></div>
+</div>
+<div class="tools">
+<p class="dedication">For Dad</p>
+<div class="options">
+<button type="button" id="captions" aria-label="English captions" aria-pressed="false"><svg viewBox="0 0 24 20" aria-hidden="true"><rect x="1.5" y="2.5" rx="2.3" width="21" height="15" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 8a2.65 2.65 0 1 0 0 4m8-4a2.65 2.65 0 1 0 0 4" fill="none" stroke-linecap="round" stroke-width="1.75" stroke="currentColor"/></svg><span>Captions</span></button>
+<button type="button" id="chapters" aria-expanded="false" aria-controls="index"><svg viewBox="0 0 22 20" aria-hidden="true" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 4h1m4 0h13M2 10h1m4 0h13M2 16h1m4 0h13"/></svg>Chapters<svg class="arrow" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5l5 5 5-5"/></svg></button>
+</div></div>
+<div id="index" hidden><ol><li><button type="button" data-time="0.0"><time>00:00</time><span>Side by Side</span></button></li>
+<li><button type="button" data-time="44.998"><time>00:44</time><span>Two farms</span></button></li>
+<li><button type="button" data-time="121.279"><time>02:01</time><span>Little Mary Emily</span></button></li>
+<li><button type="button" data-time="136.254"><time>02:16</time><span>Emily in print</span></button></li>
+<li><button type="button" data-time="198.715"><time>03:18</time><span>Five pages apart</span></button></li>
+<li><button type="button" data-time="314.037"><time>05:14</time><span>The Fourth of July</span></button></li>
+<li><button type="button" data-time="390.326"><time>06:30</time><span>A place in the music</span></button></li>
+<li><button type="button" data-time="488.129"><time>08:08</time><span>The Pastor’s Message</span></button></li>
+<li><button type="button" data-time="522.679"><time>08:42</time><span>The names on the page</span></button></li>
+<li><button type="button" data-time="632.681"><time>10:32</time><span>In their memory</span></button></li>
+<li><button type="button" data-time="679.695"><time>11:19</time><span>Part Two · The lineage</span></button></li>
+<li><button type="button" data-time="746.699"><time>12:26</time><span>A gift of land</span></button></li>
+<li><button type="button" data-time="800.774"><time>13:20</time><span>Two men named Henry</span></button></li>
+<li><button type="button" data-time="860.703"><time>14:20</time><span>A name on two shores</span></button></li>
+<li><button type="button" data-time="908.678"><time>15:08</time><span>The mothers</span></button></li>
+<li><button type="button" data-time="934.765"><time>15:34</time><span>One king</span></button></li>
+<li><button type="button" data-time="989.258"><time>16:29</time><span>Judith’s choice</span></button></li>
+<li><button type="button" data-time="1021.955"><time>17:01</time><span>The last name</span></button></li>
+<li><button type="button" data-time="1066.157"><time>17:46</time><span>Back home</span></button></li>
+<li><button type="button" data-time="1119.472"><time>18:39</time><span>For Dad</span></button></li></ol></div>
+<p class="err" role="status" hidden>Having trouble playing the film? <a href="side-by-side.mp4">Open the video directly</a>.</p>
+<noscript><style>.options{display:none}</style>Side by Side · A film by Ethan Blackburn</noscript>
+</section>
+<section id="family" aria-labelledby="treeTitle">
+<div class="tree-intro"><div><p class="over">The Blackburns</p><h2 id="treeTitle">Explore the family tree</h2></div>
+<a class="expand" href="tree/#tree/family" target="_blank" rel="noopener">Open full tree <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a></div>
+<p class="hint">Start with Ed and Emily. Select a name to follow a family line and see the records behind it. Living relatives are numbered in the tree.</p>
+<iframe loading="lazy" src="tree/#tree" title="Interactive Blackburn family tree" allowfullscreen></iframe>
+</section>
+</main>
+<footer><span>Side by Side <i>·</i> A film by Ethan Blackburn</span><a href="#film">Back to film ↑</a></footer>
+</body></html>
